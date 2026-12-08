@@ -2,7 +2,7 @@
 
 Save part of a conversation as an Obsidian note, then keep editing the same Markdown file with Codex or Claude Code.
 
-## English
+## English Instruction
 
 1. **Install the skill.** Send this prompt to each assistant you want to use:
 
@@ -18,7 +18,7 @@ Save part of a conversation as an Obsidian note, then keep editing the same Mark
 
    > Open [saved file path] and append a checklist of the next steps we just discussed.
 
-## 中文
+## 中文使用指南
 
 1. **安装 skill。** 在你想使用的 Codex 或 Claude Code 里发送：
 
